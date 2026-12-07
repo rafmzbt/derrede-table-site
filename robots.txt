@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://derredetable.com.do/sitemap.xml
